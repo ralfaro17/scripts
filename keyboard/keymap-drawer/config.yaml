@@ -1,0 +1,116 @@
+draw_config:
+  dark_mode: auto
+  draw_key_sides: true
+  key_w: 60.0
+  key_h: 56.0
+  key_rx: 6.0
+  key_ry: 6.0
+  outer_pad_w: 24.0
+  outer_pad_h: 44.0
+  append_colon_to_layer_header: false
+  style_layer_activators: true
+  shrink_wide_legends: 7
+  footer_text: ""
+  svg_extra_style: |
+    /* Typography */
+    text.label { font-size: 16px; fill: #1f2328; stroke: #ffffff; }
+    text.tap { font-size: 12.5px; font-weight: 600; }
+    text.hold { font-size: 10px; font-weight: 600; }
+    text.shifted { font-size: 10px; font-weight: 600; }
+
+    /* Light mode palette (opaque, high-contrast) */
+    svg.keymap { fill: #1f2328; }
+    rect.key { fill: #f6f8fa; stroke: #afb8c1; stroke-width: 1.2; }
+    rect.key.side { fill: #dce2e8; stroke: #afb8c1; filter: none; }
+    rect.key.trans { fill: #f3f4f6; stroke: #c5cdd5; stroke-dasharray: 4, 3; }
+    rect.key.trans.side { fill: #e4e7eb; stroke: #c5cdd5; stroke-dasharray: none; }
+    text.trans { fill: #57606a; }
+    text.hold { fill: #0550ae; }
+    text.shifted { fill: #32383f; }
+
+    rect.mod { fill: #e6ebf1; stroke: #8c959f; }
+    rect.mod.side { fill: #cfd6de; stroke: #8c959f; }
+    text.mod { fill: #24292f; }
+
+    rect.trig { fill: #eaf5ff; stroke: #218bff; stroke-width: 1.3; }
+    rect.trig.side { fill: #c6e2ff; stroke: #218bff; }
+    text.trig { fill: #09407a; }
+    text.trig.hold { fill: #0550ae; }
+
+    rect.held { fill: #dafbe1; stroke: #1a7f37; stroke-width: 1.6; }
+    rect.held.side { fill: #aceebb; stroke: #1a7f37; }
+    text.held { fill: #116329; font-weight: 700; }
+
+    rect.nav { fill: #efe4d4; stroke: #8d6748; }
+    rect.nav.side { fill: #d8c5aa; stroke: #8d6748; }
+    text.nav { fill: #4a2e16; }
+
+    rect.mouse { fill: #fbefff; stroke: #8250df; }
+    rect.mouse.side { fill: #e2c5ff; stroke: #8250df; }
+    text.mouse { fill: #5a32a3; }
+
+    rect.sym { fill: #fff8c5; stroke: #9a6700; }
+    rect.sym.side { fill: #fae17d; stroke: #9a6700; }
+    text.sym { fill: #633c01; }
+
+    rect.num { fill: #d7f7f9; stroke: #0c7b88; }
+    rect.num.side { fill: #a4e8ee; stroke: #0c7b88; }
+    text.num { fill: #074f57; }
+
+    rect.switch { fill: #ffeff7; stroke: #bf3989; }
+    rect.switch.side { fill: #ffceea; stroke: #bf3989; }
+    text.switch { fill: #8c2360; }
+
+    rect.sys { fill: #ffebe9; stroke: #cf222e; }
+    rect.sys.side { fill: #ffcecb; stroke: #cf222e; }
+    text.sys { fill: #82071e; }
+
+    /* Dark mode palette (opaque, high-contrast) */
+    @media (prefers-color-scheme: dark) {
+      svg.keymap { fill: #f0f6fc; }
+      text.label { fill: #f0f6fc; stroke: #0d1117; }
+      rect.key { fill: #262c36; stroke: #57606a; stroke-width: 1.2; }
+      rect.key.side { fill: #161b22; stroke: #57606a; filter: none; }
+      rect.key.trans { fill: #1b2028; stroke: #484f58; stroke-dasharray: 4, 3; }
+      rect.key.trans.side { fill: #12161c; stroke: #484f58; stroke-dasharray: none; }
+      text.trans { fill: #9ca5b0; }
+      text.hold { fill: #79c0ff; }
+      text.shifted { fill: #c9d1d9; }
+
+      rect.mod { fill: #353d49; stroke: #768390; }
+      rect.mod.side { fill: #22272e; stroke: #768390; }
+      text.mod { fill: #e6edf3; }
+
+      rect.trig { fill: #1d3550; stroke: #58a6ff; stroke-width: 1.3; }
+      rect.trig.side { fill: #122234; stroke: #58a6ff; }
+      text.trig { fill: #e6f1ff; }
+      text.trig.hold { fill: #8ccaff; }
+
+      rect.held { fill: #1b4332; stroke: #3fb950; stroke-width: 1.6; }
+      rect.held.side { fill: #112d21; stroke: #3fb950; }
+      text.held { fill: #aff5b4; font-weight: 700; }
+
+      rect.nav { fill: #543d30; stroke: #d2a679; }
+      rect.nav.side { fill: #38281f; stroke: #d2a679; }
+      text.nav { fill: #fae6d2; }
+
+      rect.mouse { fill: #2d1f4d; stroke: #a371f7; }
+      rect.mouse.side { fill: #1d1433; stroke: #a371f7; }
+      text.mouse { fill: #e2c5ff; }
+
+      rect.sym { fill: #3f2d0d; stroke: #d29922; }
+      rect.sym.side { fill: #291d08; stroke: #d29922; }
+      text.sym { fill: #fbe088; }
+
+      rect.num { fill: #12383e; stroke: #39c5cf; }
+      rect.num.side { fill: #0b2428; stroke: #39c5cf; }
+      text.num { fill: #b3f0f5; }
+
+      rect.switch { fill: #431c33; stroke: #f778ba; }
+      rect.switch.side { fill: #2b1221; stroke: #f778ba; }
+      text.switch { fill: #ffd3eb; }
+
+      rect.sys { fill: #471a1d; stroke: #f85149; }
+      rect.sys.side { fill: #2e1113; stroke: #f85149; }
+      text.sys { fill: #ffdcd7; }
+    }

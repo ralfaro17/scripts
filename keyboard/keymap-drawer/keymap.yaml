@@ -1,0 +1,53 @@
+layout:
+  qmk_info_json: info.json
+  layout_name: LAYOUT_60_ansi_7u
+
+layers:
+  QWERTY:
+    - [{t: "` / Esc", s: "65%: `", type: mod}, "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", {t: "Bspc", type: mod}]
+    - [{t: "Tab", type: mod}, "Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "[", "]", "\\"]
+    - [{t: "Caps", h: "Numpad", type: trig}, "A", "S", "D", {t: "F", h: "Nav", type: trig}, "G", "H", {t: "J", h: "Mouse", type: trig}, "K", "L", ";", "'", {t: "Enter", type: mod}]
+    - [{t: "LShift", type: mod}, "Z", "X", "C", "V", "B", "N", "M", ",", ".", "/", {t: "RShift", type: mod}]
+    - [{t: "LCtrl", type: mod}, {t: "Win", type: mod}, {t: "LAlt", type: mod}, {t: "Space", h: "Symbols", type: trig}, {t: "AltGr", type: mod}, {t: "Win / Fn", h: "QMK: Fn", type: trig}, {t: "RCtrl", type: mod}]
+
+  Gallium:
+    - [{t: "` / Esc", s: "65%: `", type: mod}, "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", {t: "Bspc", type: mod}]
+    - [{t: "Tab", type: mod}, "B", "L", "D", "C", "Z", "J", "F", "O", "U", ",", "[", "]", "\\"]
+    - [{t: "Caps", h: "Numpad", type: trig}, "N", "R", "T", {t: "S", h: "Nav", type: trig}, "V", "Y", {t: "H", h: "Mouse", type: trig}, "A", "E", "I", "/", {t: "Enter", type: mod}]
+    - [{t: "LShift", type: mod}, "Q", "M", "W", "G", "X", "K", "P", "'", ";", ".", {t: "RShift", type: mod}]
+    - [{t: "LCtrl", type: mod}, {t: "Win", type: mod}, {t: "LAlt", type: mod}, {t: "Space", h: "Symbols", type: trig}, {t: "AltGr", type: mod}, {t: "Win / Fn", h: "QMK: Fn", type: trig}, {t: "RCtrl", type: mod}]
+
+  Navigation:
+    - [{t: "Esc", type: nav}, "", {t: "QWR", type: switch}, {t: "GAL", type: switch}, "", "", "", "", {t: "QWR", type: switch}, {t: "GAL", type: switch}, "", "", "", {t: "Bspc", type: nav}]
+    - [{t: "▽", type: trans}, "", "", "", "", "", {t: "Home", type: nav}, {t: "PgDn", type: nav}, {t: "PgUp", type: nav}, {t: "End", type: nav}, "", "", "", {t: "LRLD", s: "Kanata", type: sys}]
+    - [{t: "Esc", type: nav}, {t: "LCtrl", type: mod}, {t: "LShift", type: mod}, {t: "LAlt", type: mod}, {t: "F / S", h: "held", type: held}, "", {t: "←", type: nav}, {t: "↓", type: nav}, {t: "↑", type: nav}, {t: "→", type: nav}, {t: "Tab", type: nav}, "", {t: "Enter", type: nav}]
+    - [{t: "▽", type: trans}, "", "", "", "", "", {t: "Esc", type: nav}, {t: "Bspc", type: nav}, {t: "Enter", type: nav}, {t: "Del", type: nav}, "", {t: "▽", type: trans}]
+    - [{t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "Space", type: nav}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}]
+
+  Mouse:
+    - [{t: "Esc", type: nav}, "", {t: "QWR", type: switch}, {t: "GAL", type: switch}, "", "", "", "", {t: "QWR", type: switch}, {t: "GAL", type: switch}, "", "", "", {t: "Bspc", type: nav}]
+    - [{t: "▽", type: trans}, {t: "Back", s: "btn4", type: mouse}, {t: "Whl ←", type: mouse}, {t: "Whl ↓", type: mouse}, {t: "Whl ↑", type: mouse}, {t: "Whl →", type: mouse}, "", "", "", "", "", "", "", {t: "LRLD", s: "Kanata", type: sys}]
+    - [{t: "Esc", type: nav}, {t: "Fwd", s: "btn5", type: mouse}, {t: "Left", s: "LMB", type: mouse}, {t: "Mid", s: "MMB", type: mouse}, {t: "Right", s: "RMB", type: mouse}, "", "", {t: "J / H", h: "held", type: held}, {t: "RAlt", type: mod}, {t: "RShift", type: mod}, {t: "RCtrl", type: mod}, {t: "Esc", type: nav}, {t: "Enter", type: nav}]
+    - [{t: "▽", type: trans}, {t: "←", s: "move", type: mouse}, {t: "↓", s: "move", type: mouse}, {t: "↑", s: "move", type: mouse}, {t: "→", s: "move", type: mouse}, "", "", "", "", "", "", ""]
+    - [{t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "Space", type: nav}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}]
+
+  Symbols:
+    - [{t: "Esc", type: nav}, {t: "F1", type: nav}, {t: "F2", type: nav}, {t: "F3", type: nav}, {t: "F4", type: nav}, {t: "F5", type: nav}, {t: "F6", type: nav}, {t: "F7", type: nav}, {t: "F8", type: nav}, {t: "F9", type: nav}, {t: "F10", type: nav}, {t: "F11", type: nav}, {t: "F12", type: nav}, {t: "▽", type: trans}]
+    - [{t: "▽", type: trans}, {t: "`", type: sym}, {t: "~", type: sym}, {t: "#", type: sym}, {t: "&", type: sym}, {t: "|", type: sym}, {t: "^", type: sym}, {t: "{", type: sym}, {t: "}", type: sym}, {t: "[", type: sym}, {t: "]", type: sym}, "", "", {t: "LRLD", s: "Kanata", type: sys}]
+    - [{t: "Esc", type: nav}, {t: "!", type: sym}, {t: "_", type: sym}, {t: ":", type: sym}, {t: "=", type: sym}, {t: "$", type: sym}, {t: "@", type: sym}, {t: "(", type: sym}, {t: ")", type: sym}, {t: "'", type: sym}, {t: ";", type: sym}, {t: "Esc", type: nav}, {t: "▽", type: trans}]
+    - [{t: "▽", type: trans}, {t: "%", type: sym}, {t: "?", type: sym}, {t: "*", type: sym}, {t: "+", type: sym}, {t: "\\", type: sym}, {t: "/", type: sym}, {t: "-", type: sym}, {t: "<", type: sym}, {t: ">", type: sym}, {t: "\"", type: sym}, {t: "▽", type: trans}]
+    - [{t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "Space", h: "held", type: held}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}]
+
+  Numpad:
+    - [{t: "Esc", type: nav}, "", {t: "QWR", type: switch}, {t: "GAL", type: switch}, "", "", "", {t: "LOCK", s: "toggle", type: switch}, {t: "/", type: num}, {t: "*", type: num}, {t: "-", type: num}, "", "", {t: "Bspc", type: nav}]
+    - [{t: "▽", type: trans}, "", "", "", "", "", "", {t: "7", type: num}, {t: "8", type: num}, {t: "9", type: num}, {t: "+", type: num}, "", "", {t: "LRLD", s: "Kanata", type: sys}]
+    - [{t: "Caps", h: "held", type: held}, {t: "LCtrl", type: mod}, {t: "LShift", type: mod}, {t: "LAlt", type: mod}, "", "", {t: "NumLk", type: mod}, {t: "4", type: num}, {t: "5", type: num}, {t: "6", type: num}, {t: "+", type: num}, {t: "Esc", type: nav}, {t: "Enter", type: num}]
+    - [{t: "▽", type: trans}, "", "", "", "", "", {t: "0", type: num}, {t: "1", type: num}, {t: "2", type: num}, {t: "3", type: num}, {t: "Enter", type: num}, {t: "▽", type: trans}]
+    - [{t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "Space", type: nav}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "Enter", type: num}]
+
+  Fn:
+    - [{t: "▽", type: trans}, {t: "F1", type: nav}, {t: "F2", type: nav}, {t: "F3", type: nav}, {t: "F4", type: nav}, {t: "F5", type: nav}, {t: "F6", type: nav}, {t: "F7", type: nav}, {t: "F8", type: nav}, {t: "F9", type: nav}, {t: "F10", type: nav}, {t: "F11", type: nav}, {t: "F12", type: nav}, {t: "Del", type: nav}]
+    - [{t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "Ins", type: nav}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "PrtSc", type: nav}, {t: "ScrLk", type: nav}, {t: "BOOT", s: "QMK", type: sys}]
+    - [{t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}]
+    - [{t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "Prev", s: "MPRV", type: sym}, {t: "Play", s: "MPLY", type: sym}, {t: "Mute", s: "MUTE", type: sym}, {t: "Vol -", s: "VOLD", type: sym}, {t: "Vol +", s: "VOLU", type: sym}, {t: "Next", s: "MNXT", type: sym}, {t: "▽", type: trans}]
+    - [{t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "▽", type: trans}, {t: "Fn", h: "held", type: held}, {t: "▽", type: trans}]
