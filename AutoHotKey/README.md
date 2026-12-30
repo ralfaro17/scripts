@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="README.md"><img src="../.github/lg-button-en.svg" alt="Read in English" height="40"></a>
+  <a href="README.es.md"><img src="../.github/lg-button-es.svg" alt="Leer en español" height="40"></a>
+</p>
+
 # AutoHotkey Scripts
 
 [AutoHotkey v2](https://www.autohotkey.com/) scripts for an artificial numpad (with Alt/Unicode code OSD), mouse/scroll enhancements, media & brightness shortcuts, and natural (reversed) scrolling.

@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="README.md"><img src="../.github/lg-button-en.svg" alt="Read in English" height="40"></a>
+  <a href="README.es.md"><img src="../.github/lg-button-es.svg" alt="Leer en español" height="40"></a>
+</p>
+
 # Espanso Configuration
 
 Personal [Espanso](https://espanso.org/) text-expander config, custom matches, and installed packages.
@@ -47,12 +52,65 @@ espanso/
 
 ## Setup
 
-Copy or symlink `config/` and `match/` into your Espanso config directory (find the exact path with `espanso path`):
+1. **Install [Espanso](https://espanso.org/install/)** and start it once so it creates its config folder.
 
-- **Windows:** `%APPDATA%\espanso\`
-- **Linux:** `~/.config/espanso/`
-- **macOS:** `~/Library/Application Support/espanso/`
+2. **Find that folder** with `espanso path` (look for the `Config` line). The defaults are:
 
-*(Alternatively, instead of copying the vendored `match/packages/` folder, you can install individual packages with `espanso install <package>`.)*
+   | OS | Config folder |
+   | --- | --- |
+   | Windows | `%APPDATA%\espanso\` |
+   | Linux | `~/.config/espanso/` |
+   | macOS | `~/Library/Application Support/espanso/` |
 
-Reload after changes with `espanso restart` (or let auto-reload pick them up).
+3. **Back up anything you want to keep.** Copying overwrites files with the same name, including the `default.yml` and `base.yml` that Espanso creates.
+
+4. **Copy `config/` and `match/` into it**, from the root of this repo.
+
+   Windows (PowerShell):
+
+   ```powershell
+   Copy-Item -Recurse -Force espanso\config, espanso\match "$env:APPDATA\espanso\"
+   ```
+
+   Linux:
+
+   ```bash
+   cp -r espanso/config espanso/match ~/.config/espanso/
+   ```
+
+   macOS:
+
+   ```bash
+   cp -r espanso/config espanso/match ~/Library/Application\ Support/espanso/
+   ```
+
+   The result should look like this (don't copy the outer `espanso/` folder itself, or you'll end up with `espanso/espanso/`):
+
+   ```text
+   <config folder>/
+   ├── config/default.yml
+   └── match/
+       ├── base.yml
+       ├── utils.yml
+       └── packages/
+   ```
+
+5. **Restart Espanso** with `espanso restart`.
+
+To use only some of the files, copy just those into the same locations. For example, `match/utils.yml` works on its own. You can also skip `match/packages/` and install packages individually with `espanso install <package>`.
+
+## How to Use
+
+- **Type a trigger** in any app and Espanso replaces it. For example, `:date` becomes today's date, `##cppkw` becomes `#c586c0`, and `::bold` becomes `<b></b>` with the cursor between the tags.
+- **Search all snippets** with `Ctrl + Alt + Space` when you don't remember a trigger.
+- **Add your own** under `matches:` in `match/utils.yml`, or in a new `.yml` file inside `match/`:
+
+  ```yaml
+  matches:
+    - trigger: ":hello"
+      replace: "Hello, world!"
+  ```
+
+- **See a package's triggers** in its own README, under `match/packages/<package>/`.
+
+Espanso reloads by itself when a file in its config folder changes. Edits made in this repo have no effect until you copy them over again (and edits made in the config folder need copying back here).

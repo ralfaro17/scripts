@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="README.md"><img src="../.github/lg-button-en.svg" alt="Read in English" height="40"></a>
+  <a href="README.es.md"><img src="../.github/lg-button-es.svg" alt="Leer en español" height="40"></a>
+</p>
+
 # Boot Utils — Ready-Made GLIM Multiboot USB
 
 A ready-to-copy [GLIM](https://github.com/thias/glim) (GRUB2 Live ISO Multiboot) USB setup with prebuilt GRUB2 modules, signed UEFI Secure Boot shims (Debian-based and Fedora-based), and a couple of workarounds so you can just format a USB stick, copy the files over, drop in ISOs, and boot.

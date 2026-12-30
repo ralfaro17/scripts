@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="README.md"><img src="../.github/lg-button-en.svg" alt="Read in English" height="40"></a>
+  <a href="README.es.md"><img src="../.github/lg-button-es.svg" alt="Leer en español" height="40"></a>
+</p>
+
 # Keyboard Configs
 
 Custom layered keyboard layouts (**QWERTY** and **Gallium** with shared hold layers) implemented in both [Kanata](https://github.com/jtroo/kanata) (software remapper) and [QMK](https://qmk.fm/) (firmware), plus matching [OverKeys](https://github.com/conventoangelo/OverKeys) on-screen overlay configs.

@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="README.md"><img src=".github/lg-button-en.svg" alt="Read in English" height="40"></a>
+  <a href="README.es.md"><img src=".github/lg-button-es.svg" alt="Leer en español" height="40"></a>
+</p>
+
 # scripts
 
 Personal scripts, configs, and portable utilities for Windows and Linux environments.
